@@ -14,3 +14,13 @@ Current Tech Lead: David Jones <br>
 ### Meeting days
 - Asynchronous team check-ins: Tuesdays/Thursdays/Fridays
 - Synchronous team stand up: Fridays after 1:30
+
+## General Dev Environment
+Set up your development environment how you would personally like to work, however these docs will focus on using VS code.
+### Django
+We will be using Django version 4.2
+
+#### You can install it using the following commands:
+If you have already installed a different version: <br> `pip install --upgrade django==4.2`
+
+If you have not installed django yet: <br> `pip install django==4.2`
