@@ -9,7 +9,7 @@
 8. create the django project `django-admin startproject django_project
 9. Reorder directory structure:
     1. Move `django_project/manage.py` to `portfolio/`
-    2. Move contents of `django_project/django_project/` to `django_project/
+    2. Move contents of `django_project/django_project/` to `django_project/`
     3. Remove the folder `django_project/django_project/`<br>
     **The final structure should look like this:**
 ```
