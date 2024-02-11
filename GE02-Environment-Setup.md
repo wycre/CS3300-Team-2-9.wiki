@@ -42,7 +42,7 @@ portfolio/
 4. Do `git add .` and `git commit` to create the initial commit containing your files
 5. Copy and run the commands from your new github repository for "...or push an existing repository from the command line" <br> **They should look like this:**
 ```sh
-git remote add origin git@github.com:<username>/cs3300-portfolio.git # replace <username> with your github username
+git remote add origin git@github.com:<username>/cs3300-portfolio.git # REPLACE <username>
 git branch -M main
 git push -u origin main
 ```
