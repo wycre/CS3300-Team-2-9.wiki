@@ -60,7 +60,7 @@ git commit          # commits all staged changes to the repository (use -m "mess
 git push            # pushes all commits to github
 ```
 
-You will also need to merge sprint01 back into main, to do this run the following commands:
+You will also need to merge sprint01 back into main later on, to do this run the following commands:
 ```sh
 git branch main     # changes the current branch to main
 git merge sprint01  # Merges the changes in sprint01 into the current branch (main)
