@@ -3,7 +3,7 @@
 ## Documentation Tree
 
 ### Writing Documentation
-*coming soon*
+#### [Basic Markdown Guide](https://github.com/wycre/CS3300-Team-2-9/wiki/Writing-Documentation-in-Markdown)
 
 ### GE02
 - [Environment Setup](https://github.com/wycre/CS3300-Team-2-9/wiki/1.-Environment-Setup)
