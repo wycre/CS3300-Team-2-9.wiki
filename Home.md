@@ -15,14 +15,6 @@ Current Tech Lead: David Jones <br>
 - Asynchronous team check-ins: Tuesdays/Thursdays/Fridays
 - Synchronous team stand up: Fridays after 1:30
 
-### Agenda
-- figure out team name
-- split up technical document and see which parts other groups are doing
-- install Django
-- meet up for scrum meeting on Friday February 9th at 1:30
-- team check in February 8th
-- asynchronous check in February 11th
-
 ## General Dev Environment
 Set up your development environment how you would personally like to work, however these docs will focus on using VS code.
 ### Django
