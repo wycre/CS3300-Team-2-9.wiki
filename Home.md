@@ -1,11 +1,11 @@
 # CS3300-Team-2-9 Documentation Wiki
 
-### Documentation Tree
+## Documentation Tree
 
-#### Writing Documentation
+### Writing Documentation
 *coming soon*
 
-#### GE02
+### GE02
 - [Environment Setup](https://github.com/wycre/CS3300-Team-2-9/wiki/1.-Environment-Setup)
 - [Creating the portfolio app in Django](https://github.com/wycre/CS3300-Team-2-9/wiki/2.-Create-Portfolio-App)
 - [Defining the URI and View](https://github.com/wycre/CS3300-Team-2-9/wiki/3.-Define-URI-Path-and-View)
