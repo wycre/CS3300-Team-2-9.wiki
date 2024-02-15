@@ -1,5 +1,15 @@
 # CS3300-Team-2-9 Documentation Wiki
-This wiki area will be the place to store any documentation we need to write.
+
+### Documentation Tree
+
+#### Writing Documentation
+*coming soon*
+
+#### GE02
+- [Environment Setup](https://github.com/wycre/CS3300-Team-2-9/wiki/1.-Environment-Setup)
+- [Creating the portfolio app in Django](https://github.com/wycre/CS3300-Team-2-9/wiki/2.-Create-Portfolio-App)
+- [Defining the URI and View](https://github.com/wycre/CS3300-Team-2-9/wiki/3.-Define-URI-Path-and-View)
+- [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/4.-HTML-Templates-and-Static-Files)
 
 ## Team Information
 Current Sprint: GE02 <br>
