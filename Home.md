@@ -12,9 +12,9 @@
 - [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/4.-HTML-Templates-and-Static-Files)
 
 ## Team Information
-Current Sprint: GE02 <br>
-Current Scrum Coach: Abi Drennan <br>
-Current Tech Lead: David Jones <br>
+Current Sprint: GE03 <br>
+Current Scrum Coach: David Jones <br>
+Current Tech Lead: Conner Nelson <br>
 
 ### Team Members:
 - Abi Drennan
