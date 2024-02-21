@@ -6,7 +6,7 @@
 #### [Basic Markdown Guide](https://github.com/wycre/CS3300-Team-2-9/wiki/Writing-Documentation-in-Markdown)
 
 ### GE02
-- [Environment Setup](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---1---Environment-Setup)
+- [Environment Setup](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-1-%E2%80%90-Environment-Setup)
 - [Creating the portfolio app in Django](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---2---Create-Portfolio-App)
 - [Defining the URI and View](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---3---Define-URI-Path-and-View)
 - [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---2---HTML-Templates-and-Static-Files)
