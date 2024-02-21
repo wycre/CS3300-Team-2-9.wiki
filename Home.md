@@ -7,9 +7,9 @@
 
 ### GE02
 - [Environment Setup](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-1-%E2%80%90-Environment-Setup)
-- [Creating the portfolio app in Django](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---2---Create-Portfolio-App)
-- [Defining the URI and View](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---3---Define-URI-Path-and-View)
-- [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02---2---HTML-Templates-and-Static-Files)
+- [Creating the portfolio app in Django](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-2-%E2%80%90-Create-Portfolio-App)
+- [Defining the URI and View](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-3-%E2%80%90-Define-URI-Path-and-View)
+- [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-4-%E2%80%90-HTML-Templates-and-Static-Files)
 
 ## Team Information
 Current Sprint: GE03 <br>
