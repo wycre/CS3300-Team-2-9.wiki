@@ -11,6 +11,8 @@
 - [Defining the URI and View](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-3-%E2%80%90-Define-URI-Path-and-View)
 - [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-4-%E2%80%90-HTML-Templates-and-Static-Files)
 
+### GE03
+
 ## Team Information
 Current Sprint: GE03 <br>
 Current Scrum Coach: David Jones <br>
