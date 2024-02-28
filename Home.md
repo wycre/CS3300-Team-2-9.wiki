@@ -12,6 +12,7 @@
 - [Making the HTML Template](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-4-%E2%80%90-HTML-Templates-and-Static-Files)
 
 ### GE03
+- [Models, Migrations, and Admin Page]{https://github.com/wycre/CS3300-Team-2-9/wiki/GE03-%E2%80%90-1-%E2%80%90-Models,-Migrations,-and-the-Admin-page)
 
 ## Team Information
 Current Sprint: GE03 <br>
