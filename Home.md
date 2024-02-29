@@ -13,6 +13,8 @@
 
 ### GE03
 - [Models, Migrations, and Admin Page](https://github.com/wycre/CS3300-Team-2-9/wiki/GE03-%E2%80%90-1-%E2%80%90-Models,-Migrations,-and-the-Admin-page)
+- [Model Relationships](https://github.com/wycre/CS3300-Team-2-9/wiki/GE03-%E2%80%90-2-%E2%80%90-Model-Relationships)
+- [Field Types and Definitions](https://github.com/wycre/CS3300-Team-2-9/wiki/GE03-%E2%80%90-3-%E2%80%90-Field-Types-and-Definitions)
 
 ## Team Information
 Current Sprint: GE03 <br>
