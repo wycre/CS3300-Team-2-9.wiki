@@ -24,4 +24,13 @@ about = models.TextField()
 ```
 
 ## Relationship Fields
-ForeignKey - This is used for the many to one relationship. 
+ForeignKey(to, on_delete, **options) - This is used for the many to one relationship. To establishes what the relationship between the models is. on_delete establishes what happens when one instance is deleted
+```
+portfolio = models.ForeignKey(Portfolio, on_delete=models.CASCADE, default=None)
+```
+CASCADE is saying when the object is deleted, the objects that reference them also get deleted to not cause issues
+
+OneToOneField(to, on_delete, parent_link=False, **options) - This is basically just a special version of ForeignKey where unique is automatically set to true. 
+```
+portfolio = models.OneToOneField(Portfolio, on_delete=models.CASCADE, null = True)
+```
