@@ -19,6 +19,17 @@ In our views return the HTTP response that is returned by the `render` function 
 5. `status` - The HTTP status code for the response, this defaults to 200. If you want to return an error like `404` there are better functions to use.
 6. `using` - The name of the template engine, this won't be necessary for the portfolio project.
 
+### The Context
+The primary purpose of a view is to build the context that will be rendered with the template, as well as choosing which template to use.
+
+If the page the user requested is supposed to display details about an object, then that object should be included in the context.
+
+The context is just a python dict object. You can write it like `context = {}`.
+
+You can access and add new elements to a dict by using brackets: `context["key"] = value`.
+
+You can also define the context in in one line by assigning key-value pairs within the `{}`: `context = {"key":value}`
+
 ### Returning Errors
 To return errors, you can use the HTTP error classes from `django.http`.
 For example:
