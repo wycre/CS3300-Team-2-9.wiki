@@ -1,7 +1,7 @@
 Templates are HTML files that are used to construct the final HTML that is sent to the client.
 
 ### Variables
-Variables are provided by the view through the _context_ variable. They are added to the template using `{{` and `}}`.
+Variables are provided by the view through the [context](https://github.com/wycre/CS3300-Team-2-9/wiki/GE04-%E2%80%90-1-%E2%80%90-Views#the-context) variable. They are added to the template using `{{` and `}}`.
 For example:
 ```
 My first name is {{ first_name }}. My last name is {{ last_name }}.
