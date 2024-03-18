@@ -56,3 +56,23 @@ Finally, you put the text that will appear on the button, in this case "View" an
 That will give you a button that links to a different page
 
 ### Cards
+Cards are a nice way of separating out something that repeats a lot, in this example it shows all the different projects in a portfolio. I will be basing it off of this code.
+```
+    {% for i in projects %}
+        <div class="card">
+            <div class="card-header"> {{ i.title }} </div>
+            <div class="card-body"> 
+                <a class="btn btn-primary" href="{% url 'project_detail' i.id %}">View</a>
+                <a class="btn btn-primary" href="{% url 'update_project' i.id %}">Update</a>
+                <a class="btn btn-primary" href="{% url 'delete_project' i.id %}">Delete</a>
+            </div> 
+        </div>
+        <br>
+    {% endfor %}
+```
+This code is looping through all the projects contained in the list "projects"
+The line ```<div class="card">``` declares a card\
+This line ```<div class="card-header"> {{ i.title }} </div>``` declares the next part as a "card-header" which sections it off from the body.
+i.title is a member of i, so whatever is contained in i.title will be shown in the head of the card\
+This line ```<div class="card-body">``` declares the body of the card as what comes after\
+Everything else is just the body itself or ending the tags
