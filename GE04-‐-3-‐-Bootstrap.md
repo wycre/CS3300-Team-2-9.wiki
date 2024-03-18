@@ -72,7 +72,7 @@ Cards are a nice way of separating out something that repeats a lot, in this exa
 ```
 This code is looping through all the projects contained in the list "projects"
 The line ```<div class="card">``` declares a card\
-This line ```<div class="card-header"> {{ i.title }} </div>``` declares the next part as a "card-header" which sections it off from the body.
+This line ```<div class="card-header"> {{ i.title }} </div>``` declares the next part as a "card-header" which sections it off from the body\
 i.title is a member of i, so whatever is contained in i.title will be shown in the head of the card\
 This line ```<div class="card-body">``` declares the body of the card as what comes after\
 Everything else is just the body itself or ending the tags
