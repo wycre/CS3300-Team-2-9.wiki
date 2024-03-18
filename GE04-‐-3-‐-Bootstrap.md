@@ -4,7 +4,7 @@ Bootstrap is a front-end framework that has prebuilt javascript and CSS componen
 ## Installing Bootstrap
 1. Make sure you are in your virtual environment. [Found Here](https://github.com/wycre/CS3300-Team-2-9/wiki/GE02-%E2%80%90-1-%E2%80%90-Environment-Setup)
 2. Next you install it with ``` pip install django-bootstrap5 ```
-3. Add bootstrap to the downloaded apps in your settings.py file. It should look something like this
+3. Add bootstrap to the downloaded apps in your settings.py file. It should look something like this (note bootstrap towards the bottom)
 ```
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -19,4 +19,19 @@ INSTALLED_APPS = [
     'portfolio_app',
 ]
 ```
-4.
+4. At the top of your base_template.html file, add ``` {% load django_bootstrap5 %} ```
+It should look like this
+```
+{% load static %}
+{% load django_bootstrap5 %}
+
+<!DOCTYPE html>
+```
+5. Just below the <head> tag of your base_template, add these two lines of code. It needs to be in the head of the file
+```
+{% bootstrap_css %} 
+{% bootstrap_javascript %}
+```
+6. This will allow you to start using bootstrap in your base_template and all the files that inherit from it
+
+## Using Bootsrap
