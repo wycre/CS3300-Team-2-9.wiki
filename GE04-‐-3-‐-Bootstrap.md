@@ -45,6 +45,7 @@ The primary purpose of buttons in our projects was using them to link to a diffe
 <a class="btn btn-primary" href="{% url 'project_detail' i.id %}">View</a>
 ```
 This code has a primary button as the link to the project_detail page
+
 You start by setting it as an "a" class ``` <a class=```
 Next you declare the type of button ```"btn btn-primary" ```
 A primary is used here, but another good example for this one would be ```"btn btn-link"```
