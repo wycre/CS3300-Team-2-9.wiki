@@ -35,5 +35,5 @@ It should look like this
 6. This will allow you to start using bootstrap in your base_template and all the files that inherit from it
 
 ## Using Bootsrap
-Bootstrap has a lot of different functionality, to get a full idea of all the things you can do, I would go to [Bootstrap's Website] (https://getbootstrap.com/docs/4.0/components/alerts/)
+Bootstrap has a lot of different functionality, to get a full idea of all the things you can do, I would go to [Bootstrap's Website](https://getbootstrap.com/docs/4.0/components/alerts/)
 or [W3Schools Tutorial](https://www.w3schools.com/bootstrap/default.asp)
