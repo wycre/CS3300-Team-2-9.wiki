@@ -16,6 +16,11 @@
 - [Model Relationships](https://github.com/wycre/CS3300-Team-2-9/wiki/GE03-%E2%80%90-2-%E2%80%90-Model-Relationships-(Abi-Drennan))
 - [Field Types and Definitions](https://github.com/wycre/CS3300-Team-2-9/wiki/GE03-%E2%80%90-3-%E2%80%90-Field-Types-and-Definitions)
 
+### GE04
+- [Views](https://github.com/wycre/CS3300-Team-2-9/wiki/GE04-%E2%80%90-1-%E2%80%90-Views-(David-Jones))
+- [Templates](https://github.com/wycre/CS3300-Team-2-9/wiki/GE04-%E2%80%90-2-%E2%80%90-Templates-(David-Jones))
+- [Bootstrap](https://github.com/wycre/CS3300-Team-2-9/wiki/GE04-%E2%80%90-3-%E2%80%90-Bootstrap-(Conner-Nelson))
+- [Forms](https://github.com/wycre/CS3300-Team-2-9/wiki/GE04-%E2%80%90-4-%E2%80%90-Forms-(Abi-Drennan))
 ## Team Information
 Current Sprint: GE04 <br>
 Current Scrum Coach: Conner Nelson <br>
