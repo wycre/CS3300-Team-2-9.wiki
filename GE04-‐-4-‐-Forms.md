@@ -39,7 +39,7 @@ class FormName(forms.Form):
      field_name = forms.Field(**options)
 ```
 
-Below is an example from `forms.py` in Visual Studio Code:
+Below is an example from `forms.py` in `portfolio_app`:
 ```
 from django.forms import ModelForm
 from .models import Project, Portfolio, Student
