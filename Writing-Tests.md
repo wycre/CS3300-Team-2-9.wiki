@@ -1,0 +1,82 @@
+## Unit Tests
+
+
+## Integration Tests
+We use Selenium for our integration testing. All tests are to be placed inside the `journal_app/tests` directory.
+
+Each integration test should be placed inside its own file (e.g. `test_forms_journal_integration.py`).
+- Test files MUST start with `test_`
+- Test files SHOULD contain the name of the modules that it tests
+- Test files SHOULD include `_integration` at the end to separate it from unit tests.
+
+### Common Imports
+```python
+from django.test import TestCase
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support.wait import WebDriverWait
+```
+
+Tests should take the following format:
+```python
+class TestName(TestCase):
+    """Description of test"""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.driver = webdriver.Firefox()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.driver.quit()
+
+    def test(self):
+        # Place your testing here
+
+    def teardown(self)
+        # Put any additional cleanup here
+```
+
+You will need to send the driver to the correct page:
+`self.driver.get('testurl')`
+
+### Finding Elements
+You can find elements using the `driver.find_element` method. It accepts the following arguments:
+1. by: (use the By enum to choose how it searches the DOM e.g. By.CSS_SELECTOR, By.XPATH)
+2. value: (The value that will be used to find the element)
+
+XPATHs are direct paths that uniquely refer to an element on the page
+CSS_SELECTORs can be CSS classes or ID fields (e.g. `.container`, `#title`)
+
+### Working with elements
+You can use the `WebElement.send_keys` method to send keys to any type of fields.
+This accepts strings or enum values in the `Keys` enum. 
+
+If you want to upload a file to a file upload field, you can use `WebElement.send_keys` with the path of the file intended to be uploaded. In general you will want to use the absolute path. Here is some code that you can use to obtain the path:
+```python
+test_image = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "assets", "test_image.jpg")
+)
+```
+
+
+### Waiting for page loads and redirect
+The easy way to wait for a page to change is to use code like this:
+```python
+wait = WebDriverWait(self.driver, 10)
+wait.until(lambda condition: <boolean condition>)
+```
+
+### Testing Values
+Testing that values are what is expected is performed with assertions.
+For example:
+```python
+assert 'Test Journal Alpha' in self.driver.page_source
+assert 'John Doe III' in self.driver.page_source
+assert 'Memo Field' in self.driver.page_source
+assert 'Newlines Supported' in self.driver.page_source
+assert 'defaults/journal_icon.svg' not in self.driver.page_source
+```
+
+If an assertion fails, the rest of the code should stop executing and allow you to see where it failed.
