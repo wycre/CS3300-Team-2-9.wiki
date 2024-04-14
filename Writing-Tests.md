@@ -80,3 +80,5 @@ assert 'defaults/journal_icon.svg' not in self.driver.page_source
 ```
 
 If an assertion fails, the rest of the code should stop executing and allow you to see where it failed.
+
+## Role-Based Permissions
