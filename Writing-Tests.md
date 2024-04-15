@@ -1,4 +1,13 @@
 ## Unit Tests
+Unit tests are used to test the individual parts of a Django app. They are important to know if everything is working as it is supposed individually. this helps to pinpoint any problems you may encounter. Generally, unit tests go in the tests.py file of your app.
+
+### TestCase
+This is the most important import when it comes to testing
+```
+from django.test import TestCase
+```
+TestCase is responsible for creating a new database when running unit tests. This ensures the things you already have created won't be affected by the testing.
+
 
 
 ## Integration Tests
