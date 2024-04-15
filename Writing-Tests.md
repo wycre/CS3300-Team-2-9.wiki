@@ -48,6 +48,35 @@ from django.core.urlresolvers import reverse
         self.assertIn(w.title, resp.content)
 ```
 - forms
+    - form testing builds the information for the form and then checks that the form is or isn't valid
+```
+def test_valid_form(self):
+    w = Whatever.objects.create(title='Foo', body='Bar')
+    data = {'title': w.title, 'body': w.body,}
+    form = WhateverForm(data=data)
+    self.assertTrue(form.is_valid())
+
+def test_invalid_form(self):
+    w = Whatever.objects.create(title='Foo', body='')
+    data = {'title': w.title, 'body': w.body,}
+    form = WhateverForm(data=data)
+    self.assertFalse(form.is_valid())
+```
+
+### Coverage
+Coverage tells you how much of the codebase you have tested, you can use coverage by going in your VM and running
+```
+python3 -m pip install coverage
+```
+on the command line. This will install coverage in your VM\
+
+To use coverage when running tests use
+``` coverage run manage.py test ```
+Then to get the coverage results use
+``` coverage report ```
+or
+``` coverage html ```
+to get a link that shows everything on a browser
 
 
 ## Integration Tests
