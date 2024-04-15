@@ -31,7 +31,7 @@ The three things that generally need to be tested (at least for our purposes) ar
 - models
 - views
 - forms
-
+An example of testing the model is up above, in 'test_whatever_creation'
 
 
 ## Integration Tests
