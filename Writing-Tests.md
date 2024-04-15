@@ -8,7 +8,7 @@ from django.test import TestCase
 ```
 TestCase is responsible for creating a new database when running unit tests. This ensures the things you already have created won't be affected by the testing.\
 
-To use it, you pass TestCase into the class and then start creating the tests. This example is from [this very useful website] (https://realpython.com/testing-in-django-part-1-best-practices-and-examples/)
+To use it, you pass TestCase into the class and then start creating the tests. This example is from [this very useful website](https://realpython.com/testing-in-django-part-1-best-practices-and-examples)
 ```
 from django.test import TestCase
 from whatever.models import Whatever
