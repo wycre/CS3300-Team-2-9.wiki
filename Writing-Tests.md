@@ -29,9 +29,24 @@ class WhateverTest(TestCase):
 Inside the class, unit tests are generally written via creating an object, followed by testing to see if they work. As you can see above, they created 'whatever' and then they tested to see if it was working correctly.\
 The three things that generally need to be tested (at least for our purposes) are
 - models
-    - An example of testing the model is shown up above, in 'test_whatever_creation'. Common ways of testing the model are using [assertEqual and 
+    - An example of testing the model is shown up above, in 'test_whatever_creation'. The  main method of testing involves using [assertEqual and 
 assertTrue](https://docs.python.org/3/library/unittest.html#unittest.TestCase.assertEqual)
 - views
+    - views use 'reverse' in order to be able to get the information from the view. It should look something like this
+```
+from django.test import TestCase
+from whatever.models import Whatever
+from django.core.urlresolvers import reverse
+
+    # note that this is inside the class 'WhateverTest'
+    def test_whatever_list_view(self):
+        w = self.create_whatever()
+        url = reverse("whatever.views.whatever")
+        resp = self.client.get(url)
+
+        self.assertEqual(resp.status_code, 200)
+        self.assertIn(w.title, resp.content)
+```
 - forms
 
 
