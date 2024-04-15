@@ -29,10 +29,10 @@ class WhateverTest(TestCase):
 Inside the class, unit tests are generally written via creating an object, followed by testing to see if they work. As you can see above, they created 'whatever' and then they tested to see if it was working correctly.\
 The three things that generally need to be tested (at least for our purposes) are
 - models
+    - An example of testing the model is shown up above, in 'test_whatever_creation'. Common ways of testing the model are using [assertEqual and 
+assertTrue](https://docs.python.org/3/library/unittest.html#unittest.TestCase.assertEqual)
 - views
 - forms
-
-An example of testing the model is shown up above, in 'test_whatever_creation'. Common ways of testing the model are using [assertEqual and assertTrue](https://docs.python.org/3/library/unittest.html#unittest.TestCase.assertEqual)
 
 
 ## Integration Tests
