@@ -72,9 +72,9 @@ on the command line. This will install coverage in your VM
 
 To use coverage when running tests use
 ``` coverage run manage.py test ```
-Then to get the coverage results use
+Then to get the coverage results on the command line use
 ``` coverage report ```
-or
+or use
 ``` coverage html ```
 to get a link that shows everything on a browser
 
