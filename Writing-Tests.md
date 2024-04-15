@@ -26,7 +26,7 @@ class WhateverTest(TestCase):
 ```
 
 ### Writing Unit Tests
-
+Inside the class, unit tests are generally written via creating an object, followed by testing to see if they work. As you can see above, they created 'whatever' and then they tested to see if it was working correctly.
 
 
 ## Integration Tests
