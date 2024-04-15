@@ -30,8 +30,9 @@ Inside the class, unit tests are generally written via creating an object, follo
 The three things that generally need to be tested (at least for our purposes) are
 - models
 - views
-- forms
-An example of testing the model is up above, in 'test_whatever_creation'
+- forms\
+
+An example of testing the model is shown up above, in 'test_whatever_creation'. Common ways of testing the model are using [assertEqual and assertTrue](https://docs.python.org/3/library/unittest.html#unittest.TestCase.assertEqual)
 
 
 ## Integration Tests
