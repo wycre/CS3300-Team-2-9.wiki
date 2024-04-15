@@ -78,6 +78,8 @@ or use
 ``` coverage html ```
 to get a link that shows everything on a browser
 
+To get more in depth information the coverage.py documenation can be found [here](https://coverage.readthedocs.io/en/latest)
+
 
 ## Integration Tests
 We use Selenium for our integration testing. All tests are to be placed inside the `journal_app/tests` directory.
