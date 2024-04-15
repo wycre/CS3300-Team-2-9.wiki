@@ -68,7 +68,7 @@ Coverage tells you how much of the codebase you have tested, you can use coverag
 ```
 python3 -m pip install coverage
 ```
-on the command line. This will install coverage in your VM\
+on the command line. This will install coverage in your VM
 
 To use coverage when running tests use
 ``` coverage run manage.py test ```
