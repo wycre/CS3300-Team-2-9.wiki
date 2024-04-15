@@ -6,7 +6,26 @@ This is the most important import when it comes to testing
 ```
 from django.test import TestCase
 ```
-TestCase is responsible for creating a new database when running unit tests. This ensures the things you already have created won't be affected by the testing.
+TestCase is responsible for creating a new database when running unit tests. This ensures the things you already have created won't be affected by the testing.\
+
+To use it, you pass TestCase into the class and then start creating the tests. This example is from [this very useful website] (https://realpython.com/testing-in-django-part-1-best-practices-and-examples/)
+```
+from django.test import TestCase
+from whatever.models import Whatever
+
+# models test
+class WhateverTest(TestCase):
+
+    def create_whatever(self, title="only a test", body="yes, this is only a test"):
+        return Whatever.objects.create(title=title, body=body, created_at=timezone.now())
+
+    def test_whatever_creation(self):
+        w = self.create_whatever()
+        self.assertTrue(isinstance(w, Whatever))
+        self.assertEqual(w.__unicode__(), w.title)
+```
+
+### Writing Unit Tests
 
 
 
